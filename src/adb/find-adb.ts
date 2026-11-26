@@ -12,9 +12,9 @@ export interface FindAdbEnv {
   isFile: (p: string) => boolean;
 }
 
-export type AdbSource = 'flag' | 'path' | 'sdk' | 'common';
+type AdbSource = 'flag' | 'path' | 'sdk' | 'common';
 
-export interface FoundAdb {
+interface FoundAdb {
   path: string;
   source: AdbSource;
 }
@@ -34,7 +34,7 @@ function adbFileName(platform: NodeJS.Platform): string {
   return platform === 'win32' ? 'adb.exe' : 'adb';
 }
 
-export function candidateLocations(e: FindAdbEnv): { path: string; source: AdbSource }[] {
+function candidateLocations(e: FindAdbEnv): { path: string; source: AdbSource }[] {
   const pp = p(e.platform);
   const name = adbFileName(e.platform);
   const out: { path: string; source: AdbSource }[] = [];

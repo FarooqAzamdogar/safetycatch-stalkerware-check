@@ -43,7 +43,7 @@ export interface StepOutput {
   record?: StepRecord;
 }
 
-export type IntegrityStatus = 'verified' | 'modified' | 'no-manifest' | 'live';
+type IntegrityStatus = 'verified' | 'modified' | 'no-manifest' | 'live';
 
 export interface Snapshot {
   origin: { kind: 'live'; serial: string } | { kind: 'directory'; path: string };

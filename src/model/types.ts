@@ -24,7 +24,7 @@ export const SOURCE_IDS = [
 ] as const;
 export type SourceId = (typeof SOURCE_IDS)[number];
 
-export type SourceStatus = 'ok' | 'partial' | 'missing' | 'denied' | 'unsupported' | 'error' | 'not-requested';
+type SourceStatus = 'ok' | 'partial' | 'missing' | 'denied' | 'unsupported' | 'error' | 'not-requested';
 
 export interface SourceState {
   status: SourceStatus;
@@ -95,7 +95,7 @@ export type DeviceFact = (typeof DEVICE_FACTS)[number];
 
 export type InstallSource = 'system' | 'play' | 'oem-store' | 'other-store' | 'package-installer' | 'adb' | 'other-app' | 'unknown';
 
-export interface AppDetails {
+interface AppDetails {
   accessibilityServices: string[];
   notificationListeners: string[];
   deviceAdmins: string[];
@@ -140,7 +140,7 @@ export interface DeviceInfo {
   deviceTimeLocal?: string;
 }
 
-export interface DeviceDetails {
+interface DeviceDetails {
   userCaFiles: string[];
   proxy?: string;
   privateDns?: string;

@@ -14,7 +14,7 @@ import { runRules } from '../rules/engine.ts';
 import { readSnapshotDir, SnapshotError, type Snapshot } from '../snapshot/snapshot.ts';
 import { CliError, connect, type CliIO, type Flags } from './context.ts';
 
-export function loadIndicatorSet(io: CliIO, flags: Flags): LoadedIndicators {
+function loadIndicatorSet(io: CliIO, flags: Flags): LoadedIndicators {
   const dataDir = flags.dataDir ?? defaultDataDir({ env: io.env, platform: io.platform, homedir: io.homedir });
   try {
     const opts: { explicitFile?: string; dataDir: string } = { dataDir };

@@ -24,8 +24,8 @@ export const ECHAP = {
 } as const;
 
 /** Minimum size for a downloaded set to be accepted (protects against a broken or truncated download). */
-export const MIN_ACCEPTED_APPS = 50;
-export const MIN_ACCEPTED_PACKAGES = 100;
+const MIN_ACCEPTED_APPS = 50;
+const MIN_ACCEPTED_PACKAGES = 100;
 
 export interface EchapRawFiles {
   iocYaml: string;
@@ -40,7 +40,7 @@ export interface EchapSourceInfo {
   urls: Record<(typeof ECHAP.files)[number], string>;
 }
 
-export function sha256Hex(text: string): string {
+function sha256Hex(text: string): string {
   return createHash('sha256').update(text, 'utf8').digest('hex');
 }
 

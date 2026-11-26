@@ -1,6 +1,8 @@
 # Architecture
 
 ```
+ launcher.ts ── turns on Node's compile cache, then imports bin.ts (built: dist/ag-phone.mjs)
+   │
  bin.ts ── wires real I/O (execFile, fs, fetch, clock) into CliIO
    │
  cli.ts ── parses arguments (util.parseArgs), dispatches commands
@@ -23,7 +25,7 @@
 ## Design choices
 
 - **Injected I/O.** Everything that touches the outside world goes through `CliIO` (`src/commands/context.ts`): exec, fetch, clock, file checks, stdout/stderr. Tests run the whole CLI offline with a fake adb.
-- **No runtime dependencies.** Node built-ins only; the build bundles to one ESM file.
-- **Data next to code, not inside it.** `src/paths.ts` and `dist/ag-phone.mjs` are both one folder below the package root, so `../data/echap-indicators.json` works from source and from the bundle.
+- **No runtime dependencies.** Node built-ins only; the build bundles the CLI into one ESM file (`dist/ag-phone-bin-<hash>.mjs`) behind a 244-byte launcher (`dist/ag-phone.mjs`). The launcher calls `module.enableCompileCache()` before the bundle is loaded, because a module that is already compiled cannot use the cache; if the cache is unavailable the CLI starts without it.
+- **Data next to code, not inside it.** `src/paths.ts` and the CLI bundle are both one folder below the package root, so `../data/echap-indicators.json` works from source and from the bundle.
 - **One message catalog.** `src/i18n/en.ts`; links in `src/i18n/links.ts`, each verified.
 - **Fail safe.** Missing, denied, malformed or truncated data never produces a "safe" result; it produces a "could not check" line.

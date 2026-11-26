@@ -6,7 +6,8 @@ Thank you for helping. This tool is used by people who may be in danger, so chan
 
 - Node.js 22.18 or newer (TypeScript runs directly with Node's type stripping).
 - `pnpm install --frozen-lockfile`
-- `pnpm run check` runs `typecheck` (tsc), `test` (`node --test "test/**/*.test.ts"`) and `build` (esbuild bundle to `dist/ag-phone.mjs`). It must pass before a pull request is merged.
+- `pnpm run check` runs `typecheck` (tsc), `test` (`node --test "test/**/*.test.ts"`) and `build` (esbuild: the launcher `dist/ag-phone.mjs` plus the CLI bundle `dist/ag-phone-bin-<hash>.mjs`). It must pass before a pull request is merged.
+- `pnpm run knip` finds unused files, exports and dependencies (Knip 6 via `pnpm dlx`, with `KNIP_DISABLE_RAW_TRANSFER=1` for low-memory PCs). CI runs it on Linux.
 - Run from source: `node src/bin.ts scan --snapshot test/fixtures/snapshots/stalkerware`
 
 No phone or adb is needed for development: every test uses synthetic fixtures and a fake adb.

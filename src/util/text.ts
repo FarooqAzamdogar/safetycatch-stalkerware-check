@@ -3,7 +3,7 @@
 // length-capped before parsing and sanitised before display.
 
 /** Default cap for a single ADB output we parse (bytes of UTF-16 text, roughly). */
-export const DEFAULT_MAX_TEXT = 8 * 1024 * 1024;
+const DEFAULT_MAX_TEXT = 8 * 1024 * 1024;
 
 export interface CappedText {
   text: string;
@@ -17,7 +17,7 @@ export function capText(input: string, max: number = DEFAULT_MAX_TEXT): CappedTe
 }
 
 /** Normalise CRLF, CRCRLF (old adb on Windows) and lone CR to LF. */
-export function normalizeNewlines(input: string): string {
+function normalizeNewlines(input: string): string {
   return input.replace(/\r+\n/g, '\n').replace(/\r/g, '\n');
 }
 

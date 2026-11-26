@@ -76,6 +76,7 @@ The report always starts with safety advice, then: summary, apps to look at, pho
 - **Read-only.** Every command sent to the phone passes a strict allowlist ([src/adb/policy.ts](src/adb/policy.ts)); anything else is refused before adb starts. The exact list is in [docs/collection.md](docs/collection.md).
 - **No personal content.** It reads app and settings metadata only: no messages, photos, contacts, call history, notifications, browser history, backups or logs. Settings are read one allowlisted key at a time (no `android_id`, Bluetooth name or device name).
 - **On your computer only.** No telemetry, no analytics, no uploads.
+- **Faster starts.** The built command turns on Node's compile cache, which keeps compiled program code (never phone data) in Node's cache folder in your temp folder. Set `NODE_DISABLE_COMPILE_CACHE=1` to turn it off.
 - **Snapshots and reports are sensitive.** They show which apps are on the phone and the phone's serial number (in `manifest.json`). Store them like any other evidence: somewhere the other person cannot reach.
 
 ## Network use
@@ -115,7 +116,10 @@ See [docs/advocates.md](docs/advocates.md) for a suggested workflow, how to read
 pnpm install --frozen-lockfile
 pnpm run check      # typecheck + tests + build
 pnpm test           # node --test on TypeScript, no build needed
+pnpm run knip       # optional: unused files, exports and dependencies (Knip via pnpm dlx; also runs in CI on Linux)
 ```
+
+Start-up times and sizes: [docs/PERFORMANCE.md](docs/PERFORMANCE.md).
 
 See [CONTRIBUTING.md](CONTRIBUTING.md), [docs/architecture.md](docs/architecture.md) and [docs/rules.md](docs/rules.md).
 

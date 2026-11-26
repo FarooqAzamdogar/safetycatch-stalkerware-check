@@ -30,7 +30,7 @@ export interface IndicatorFileRef {
   bytes: number;
 }
 
-export interface IndicatorSource {
+interface IndicatorSource {
   name: string;
   repository: string;
   commit: string | null;

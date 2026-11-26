@@ -1,6 +1,6 @@
 import { capText, toLines } from '../util/text.ts';
 
-export type DeviceState =
+type DeviceState =
   | 'device'
   | 'unauthorized'
   | 'offline'

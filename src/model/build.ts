@@ -28,12 +28,12 @@ import { SOURCE_IDS } from './types.ts';
 // ---------------------------------------------------------------------------
 // Reference lists. Kept small and explicit; see docs/rules.md.
 
-export const PLAY_INSTALLERS: ReadonlyMap<string, string> = new Map([
+const PLAY_INSTALLERS: ReadonlyMap<string, string> = new Map([
   ['com.android.vending', 'Google Play Store'],
   ['com.google.android.feedback', 'Google Play Store (older Android)'],
 ]);
 
-export const OEM_STORES: ReadonlyMap<string, string> = new Map([
+const OEM_STORES: ReadonlyMap<string, string> = new Map([
   ['com.sec.android.app.samsungapps', 'Samsung Galaxy Store'],
   ['com.huawei.appmarket', 'Huawei AppGallery'],
   ['com.hihonor.appmarket', 'Honor App Market'],
@@ -45,7 +45,7 @@ export const OEM_STORES: ReadonlyMap<string, string> = new Map([
   ['com.amazon.venezia', 'Amazon Appstore'],
 ]);
 
-export const OTHER_STORES: ReadonlyMap<string, string> = new Map([
+const OTHER_STORES: ReadonlyMap<string, string> = new Map([
   ['org.fdroid.fdroid', 'F-Droid'],
   ['org.fdroid.basic', 'F-Droid Basic'],
   ['com.looker.droidify', 'Droid-ify (F-Droid client)'],
@@ -53,14 +53,14 @@ export const OTHER_STORES: ReadonlyMap<string, string> = new Map([
   ['com.aurora.store', 'Aurora Store'],
 ]);
 
-export const PACKAGE_INSTALLERS: ReadonlySet<string> = new Set([
+const PACKAGE_INSTALLERS: ReadonlySet<string> = new Set([
   'com.google.android.packageinstaller',
   'com.android.packageinstaller',
   'com.samsung.android.packageinstaller',
   'com.miui.packageinstaller',
 ]);
 
-export const ROOT_MANAGER_APPS: ReadonlySet<string> = new Set([
+const ROOT_MANAGER_APPS: ReadonlySet<string> = new Set([
   'com.topjohnwu.magisk',
   'io.github.vvb2060.magisk',
   'io.github.huskydg.magisk',
@@ -75,7 +75,7 @@ export const ROOT_MANAGER_APPS: ReadonlySet<string> = new Set([
 ]);
 
 /** Public DNS-over-TLS resolvers that do not give a third party a per-person log. */
-export const PUBLIC_PRIVATE_DNS: ReadonlySet<string> = new Set([
+const PUBLIC_PRIVATE_DNS: ReadonlySet<string> = new Set([
   'dns.google',
   'one.one.one.one',
   '1dot1dot1dot1.cloudflare-dns.com',

@@ -1,6 +1,8 @@
-// Bundle the CLI into one ESM file: dist/ag-phone.mjs. The indicator data
-// stays in data/ next to dist/ (see src/paths.ts), so it can be updated
-// without rebuilding.
+// Bundle the CLI: dist/ag-phone.mjs is a small launcher (src/launcher.ts) that
+// turns on Node's compile cache and then imports the CLI bundle (src/bin.ts),
+// which esbuild writes to its own file next to it (dist/ag-phone-bin-<hash>.mjs).
+// The indicator data stays in data/ next to dist/ (see src/paths.ts), so it can
+// be updated without rebuilding.
 import { build } from 'esbuild';
 import { existsSync, rmSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -10,9 +12,12 @@ const root = fileURLToPath(new URL('..', import.meta.url));
 if (existsSync(`${root}dist`)) rmSync(`${root}dist`, { recursive: true, force: true });
 
 await build({
-  entryPoints: [`${root}src/bin.ts`],
-  outfile: `${root}dist/ag-phone.mjs`,
+  entryPoints: { 'ag-phone': `${root}src/launcher.ts` },
+  outdir: `${root}dist`,
+  outExtension: { '.js': '.mjs' },
+  chunkNames: 'ag-phone-[name]-[hash]',
   bundle: true,
+  splitting: true,
   platform: 'node',
   format: 'esm',
   target: 'node22',

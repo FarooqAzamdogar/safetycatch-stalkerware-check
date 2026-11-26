@@ -4,7 +4,7 @@ import { execFile } from 'node:child_process';
 // (no shell on the computer), with a timeout and an output cap. Tests inject a
 // fake ExecFn so nothing here needs a real phone.
 
-export interface ExecOptions {
+interface ExecOptions {
   timeoutMs: number;
   maxBufferBytes: number;
 }

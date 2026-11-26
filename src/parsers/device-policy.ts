@@ -1,13 +1,13 @@
 import { capText, indentOf, toLines } from '../util/text.ts';
 import { isPackageName, parseComponent } from '../util/validate.ts';
 
-export interface DeviceAdmin {
+interface DeviceAdmin {
   component: string;
   pkg: string;
   user: number;
 }
 
-export interface OwnerInfo {
+interface OwnerInfo {
   pkg: string;
   component?: string;
   user?: number;

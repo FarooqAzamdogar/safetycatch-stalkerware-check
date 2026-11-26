@@ -6,7 +6,7 @@ import { isPackageName, parseComponent } from '../util/validate.ts';
 // the parser is line-based and forgiving: it reads what it recognises,
 // ignores what it does not, and reports truncation instead of failing.
 
-export interface PackageUserState {
+interface PackageUserState {
   installed?: boolean;
   hidden?: boolean;
   suspended?: boolean;
@@ -17,7 +17,7 @@ export interface PackageUserState {
   disabledComponents: Set<string>;
 }
 
-export interface DumpsysPackageInfo {
+interface DumpsysPackageInfo {
   pkg: string;
   appId?: number;
   codePath?: string;
@@ -42,7 +42,7 @@ export interface DumpsysPackageInfo {
   truncated: boolean;
 }
 
-export interface ResolverEntry {
+interface ResolverEntry {
   component: string;
   pkg: string;
   cls: string;

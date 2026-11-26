@@ -57,7 +57,7 @@ export function adbProblemMessage(found: FindAdbResult, flags: Flags): string {
 }
 
 /** Explain a device state in plain language, or undefined when the device is ready. */
-export function deviceStateMessage(device: AdbDevice): string | undefined {
+function deviceStateMessage(device: AdbDevice): string | undefined {
   switch (device.state) {
     case 'device':
       return undefined;

@@ -10,7 +10,7 @@ export interface EngineResult {
   rulesRun: number;
 }
 
-export function sourceAvailable(model: DeviceModel, id: SourceId): boolean {
+function sourceAvailable(model: DeviceModel, id: SourceId): boolean {
   const s = model.sources.get(id)?.status;
   return s === 'ok' || s === 'partial';
 }

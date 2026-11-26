@@ -1,7 +1,7 @@
 import { capText, toLines } from '../util/text.ts';
 import { isApkPath, isPackageName } from '../util/validate.ts';
 
-export interface PmPackageLine {
+interface PmPackageLine {
   pkg: string;
   path?: string;
   installer?: string | null;

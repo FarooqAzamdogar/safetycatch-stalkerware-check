@@ -10,7 +10,7 @@ import type { EngineResult } from '../rules/engine.ts';
 import { severityRank, type Category, type Finding, type Severity } from '../rules/types.ts';
 import type { Snapshot } from '../snapshot/snapshot.ts';
 
-export interface ReportLink {
+interface ReportLink {
   id: LinkId;
   label: string;
   url: string;
@@ -30,7 +30,7 @@ export interface ReportFinding {
   link?: ReportLink;
 }
 
-export interface ReportApp {
+interface ReportApp {
   pkg: string;
   severity: Severity;
   installSource: string;
@@ -39,7 +39,7 @@ export interface ReportApp {
   findings: ReportFinding[];
 }
 
-export interface ReportNotChecked {
+interface ReportNotChecked {
   ruleId: string;
   reason: string;
   text: string;

@@ -64,7 +64,7 @@ async function get(fetchFn: FetchFn, url: string, accept: string, maxBytes: numb
 }
 
 /** Ask GitHub for the newest commit on the branch so all files come from the same version. */
-export async function latestCommit(fetchFn: FetchFn, timeoutMs = 30_000): Promise<{ sha: string; date: string | null } | undefined> {
+async function latestCommit(fetchFn: FetchFn, timeoutMs = 30_000): Promise<{ sha: string; date: string | null } | undefined> {
   try {
     const text = await get(fetchFn, API_COMMITS, 'application/vnd.github+json', 1024 * 1024, timeoutMs);
     const data: unknown = JSON.parse(text);
@@ -120,7 +120,7 @@ export async function updateIndicators(options: UpdateOptions): Promise<UpdateRe
 }
 
 /** Write to a temporary file next to the target, then rename over it. */
-export function writeAtomic(file: string, content: string): void {
+function writeAtomic(file: string, content: string): void {
   mkdirSync(path.dirname(file), { recursive: true });
   const tmp = `${file}.${process.pid}.tmp`;
   try {

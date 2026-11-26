@@ -23,6 +23,7 @@
     "test": "node --test \"test/**/*.test.ts\"",
     "build": "node scripts/build.ts",
     "check": "node --run typecheck && node --run test && node --run build",
+    "knip": "node scripts/knip.ts",
     "start": "node src/bin.ts"
   },
   "keywords": [

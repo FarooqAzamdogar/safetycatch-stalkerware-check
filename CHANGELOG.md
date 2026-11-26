@@ -8,6 +8,21 @@ All notable changes to this project are documented here. The format follows [Kee
 
 - Switched from npm to pnpm 11 (`packageManager: pnpm@11.29.0`, `pnpm-lock.yaml`). pnpm keeps one shared copy of each package on disk and hard-links it into every project, which cut the suite's dependency footprint on a development PC. pnpm 11 is used because it is plain JavaScript; pnpm 12 ships an unsigned native executable. Dependency install scripts are not allowed to run (`pnpm-workspace.yaml`). Package scripts chain with `node --run`.
 - CI uses `pnpm/action-setup` and current pinned versions of `actions/checkout` and `actions/setup-node`.
+- `ag-phone` turns on Node's on-disk compile cache (`module.enableCompileCache()`, compiled code only, no
+  phone data), so starts after the first reuse compiled code: `dist/ag-phone.mjs` is now a small launcher
+  that enables the cache and then loads the unchanged CLI bundle `dist/ag-phone-bin-<hash>.mjs`. If the
+  cache cannot be used the CLI starts without it; `NODE_DISABLE_COMPILE_CACHE=1` turns it off. Measured
+  saving on this repository's small bundle: about 2-4 ms for `--help` and 3-14 ms for a fixture scan (see
+  [docs/PERFORMANCE.md](docs/PERFORMANCE.md)).
+
+### Added
+
+- `pnpm run knip` (Knip 6 via `pnpm dlx`, with `KNIP_DISABLE_RAW_TRANSFER=1` for low-memory PCs) and a
+  Knip job in CI on Linux.
+
+### Removed
+
+- `export` from 35 names that Knip found are used only inside their own file.
 
 ## [0.1.0] - 2026-11-26
 
