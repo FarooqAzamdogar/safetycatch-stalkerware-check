@@ -5,8 +5,8 @@ Thank you for helping. This tool is used by people who may be in danger, so chan
 ## Setup
 
 - Node.js 22.18 or newer (TypeScript runs directly with Node's type stripping).
-- `npm ci`
-- `npm run check` runs `typecheck` (tsc), `test` (`node --test "test/**/*.test.ts"`) and `build` (esbuild bundle to `dist/ag-phone.mjs`). It must pass before a pull request is merged.
+- `pnpm install --frozen-lockfile`
+- `pnpm run check` runs `typecheck` (tsc), `test` (`node --test "test/**/*.test.ts"`) and `build` (esbuild bundle to `dist/ag-phone.mjs`). It must pass before a pull request is merged.
 - Run from source: `node src/bin.ts scan --snapshot test/fixtures/snapshots/stalkerware`
 
 No phone or adb is needed for development: every test uses synthetic fixtures and a fake adb.
@@ -46,7 +46,7 @@ Copy `src/i18n/en.ts` to a new catalog with the same keys. Machine translations 
 node src/bin.ts update-iocs --output data/echap-indicators.json
 ```
 
-Review the diff (new and removed package names), update the commit and date in `NOTICE`, and run `npm run check`.
+Review the diff (new and removed package names), update the commit and date in `NOTICE`, and run `pnpm run check`.
 
 ## Review checklist
 

@@ -40,8 +40,8 @@ You need a computer (Windows, macOS or Linux), a USB cable that carries data, an
 3. **This tool.** It is not published to npm yet. From a copy of this repository:
 
    ```sh
-   npm ci
-   npm run build
+   pnpm install --frozen-lockfile
+   pnpm run build
    node dist/ag-phone.mjs doctor
    ```
 
@@ -106,15 +106,15 @@ See [docs/advocates.md](docs/advocates.md) for a suggested workflow, how to read
 ## Dependencies
 
 - **Runtime: none.** The CLI uses only Node.js built-ins (`child_process.execFile`, `fs`, `crypto`, `util.parseArgs`, `fetch`). YAML is read by a small strict parser in this repo ([src/iocs/yaml-subset.ts](src/iocs/yaml-subset.ts)) rather than a dependency.
-- **Development only** (pinned exact versions): `typescript` 7.0.2, `esbuild` 0.28.2, `@types/node` 22.20.7. `npm audit --omit=dev` reports 0 vulnerabilities (there are no runtime dependencies).
+- **Development only** (pinned exact versions): `typescript` 7.0.2, `esbuild` 0.28.2, `@types/node` 22.20.7. `pnpm audit --prod` reports 0 vulnerabilities (there are no runtime dependencies).
 - **External program:** Google's `adb`, which you install yourself. It is run with `execFile` (no shell), with timeouts and output caps.
 
 ## Development
 
 ```sh
-npm ci
-npm run check      # typecheck + tests + build
-npm test           # node --test on TypeScript, no build needed
+pnpm install --frozen-lockfile
+pnpm run check      # typecheck + tests + build
+pnpm test           # node --test on TypeScript, no build needed
 ```
 
 See [CONTRIBUTING.md](CONTRIBUTING.md), [docs/architecture.md](docs/architecture.md) and [docs/rules.md](docs/rules.md).
