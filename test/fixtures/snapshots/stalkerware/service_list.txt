@@ -1,0 +1,4 @@
+Found 3 services:
+0	SurfaceFlinger: [android.ui.ISurfaceComposer]
+1	package: [android.content.pm.IPackageManager]
+2	role: [android.app.role.IRoleManager]

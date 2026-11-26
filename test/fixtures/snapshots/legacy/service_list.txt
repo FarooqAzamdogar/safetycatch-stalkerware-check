@@ -1,0 +1,3 @@
+Found 2 services:
+0	phone: [com.android.internal.telephony.ITelephony]
+1	package: [android.content.pm.IPackageManager]

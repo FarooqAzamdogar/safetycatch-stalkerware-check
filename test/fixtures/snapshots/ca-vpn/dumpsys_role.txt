@@ -1,0 +1,14 @@
+{
+  user_states=[
+    {
+      user_id=0
+      version=5
+      roles=[
+        {
+          name=android.app.role.SMS
+          holders=com.google.android.apps.messaging
+        }
+      ]
+    }
+  ]
+}

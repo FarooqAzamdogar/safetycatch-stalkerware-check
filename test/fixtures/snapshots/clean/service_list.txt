@@ -1,0 +1,7 @@
+Found 6 services:
+0	DockObserver: []
+1	SurfaceFlinger: [android.ui.ISurfaceComposer]
+2	accessibility: [android.view.accessibility.IAccessibilityManager]
+3	package: [android.content.pm.IPackageManager]
+4	device_policy: [android.app.admin.IDevicePolicyManager]
+5	role: [android.app.role.IRoleManager]

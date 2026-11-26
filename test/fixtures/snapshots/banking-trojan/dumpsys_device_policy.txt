@@ -1,0 +1,13 @@
+Current Device Policy Manager state:
+  Immutable state:
+    mHasFeature=true
+    mIsWatch=false
+  Enabled Device Admins (User 0, provisioningState: 3):
+    com.google.android.gms/com.google.android.gms.mdm.receivers.MdmDeviceAdminReceiver:
+      uid=10120
+      testOnlyAdmin=false
+      policies:
+        wipe-data
+        force-lock
+    mPasswordOwner=-1
+    mUserSetupComplete=true

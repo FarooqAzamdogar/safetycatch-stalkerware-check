@@ -1,0 +1,7 @@
+Current Device Policy Manager state:
+  Enabled Device Admins (User 0, provisioningState: 0):
+    com.wondershare.famisafe.kids/com.wondershare.famisafe.kids.receiver.AdminReceiver:
+      uid=10087
+      policies:
+        force-lock
+        wipe-data

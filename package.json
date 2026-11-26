@@ -1,0 +1,41 @@
+{
+  "name": "actionguard-phone",
+  "version": "0.1.0",
+  "description": "Survivor-aware check of an Android phone for stalkerware, spyware-like settings and banking-fraud warning signs, run from a computer over USB (ADB). Read-only.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "ag-phone": "dist/ag-phone.mjs"
+  },
+  "files": [
+    "dist",
+    "data",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "build": "node scripts/build.ts",
+    "check": "npm run typecheck && npm run test && npm run build",
+    "start": "node src/bin.ts"
+  },
+  "keywords": [
+    "stalkerware",
+    "spyware",
+    "android",
+    "adb",
+    "survivor",
+    "security"
+  ],
+  "devDependencies": {
+    "@types/node": "22.20.7",
+    "esbuild": "0.28.2",
+    "typescript": "7.0.2"
+  }
+}

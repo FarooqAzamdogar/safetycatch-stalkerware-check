@@ -1,0 +1,5 @@
+Found 4 services:
+0	package: [android.content.pm.IPackageManager]
+1	advanced_protection: [android.security.advancedprotection.IAdvancedProtectionService]
+2	intrusion_detection: [android.security.intrusiondetection.IIntrusionDetectionService]
+3	role: [android.app.role.IRoleManager]

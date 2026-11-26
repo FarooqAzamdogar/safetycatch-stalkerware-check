@@ -1,0 +1,5 @@
+* text=auto eol=lf
+
+# Fixtures reproduce raw ADB output, including Windows/old-device line endings
+# on purpose. Never convert them.
+test/fixtures/** -text diff

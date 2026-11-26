@@ -1,0 +1,5 @@
+system-excidle,com.android.providers.downloads,10045
+system-excidle,com.samsung.android.dialer,10102
+system,com.google.android.gms,10146
+system,com.samsung.android.messaging,10088
+user,com.whatsapp,10245

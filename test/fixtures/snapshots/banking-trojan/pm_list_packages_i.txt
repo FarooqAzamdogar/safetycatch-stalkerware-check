@@ -1,0 +1,14 @@
+package:android  installer=null
+package:com.android.settings  installer=null
+package:com.android.vending  installer=com.android.vending
+package:com.google.android.gms  installer=com.android.vending
+package:com.android.chrome  installer=com.android.vending
+package:com.miui.home  installer=null
+package:com.google.android.apps.messaging  installer=null
+package:com.google.android.dialer  installer=null
+package:com.google.android.inputmethod.latin  installer=null
+package:com.xiaomi.mipicks  installer=null
+package:com.whatsapp  installer=com.android.vending
+package:com.ghisler.android.TotalCommander  installer=com.android.vending
+package:com.example.player.hd  installer=com.google.android.packageinstaller
+package:com.example.parcel.tracking  installer=com.example.player.hd

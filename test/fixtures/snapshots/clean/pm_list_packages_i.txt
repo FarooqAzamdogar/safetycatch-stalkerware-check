@@ -1,0 +1,16 @@
+package:android  installer=null
+package:com.android.settings  installer=null
+package:com.android.vending  installer=com.android.vending
+package:com.google.android.gms  installer=com.android.vending
+package:com.android.chrome  installer=com.android.vending
+package:com.sec.android.app.launcher  installer=null
+package:com.samsung.android.messaging  installer=null
+package:com.samsung.android.dialer  installer=null
+package:com.samsung.android.honeyboard  installer=null
+package:com.google.android.googlequicksearchbox  installer=null
+package:com.sec.android.app.samsungapps  installer=null
+package:com.samsung.android.app.routines  installer=null
+package:com.whatsapp  installer=com.android.vending
+package:com.spotify.music  installer=com.android.vending
+package:com.duolingo  installer=com.android.vending
+package:com.samsung.android.app.notes  installer=com.sec.android.app.samsungapps

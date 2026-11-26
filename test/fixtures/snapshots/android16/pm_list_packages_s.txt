@@ -1,0 +1,3 @@
+package:android
+package:com.google.android.settings
+package:com.android.vending

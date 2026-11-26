@@ -1,0 +1,4 @@
+package:android  installer=null
+package:com.google.android.settings  installer=null
+package:com.android.vending  installer=com.android.vending
+package:com.x8bit.bitwarden  installer=com.android.vending

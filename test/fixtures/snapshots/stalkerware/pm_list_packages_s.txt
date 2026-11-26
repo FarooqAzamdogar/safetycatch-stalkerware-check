@@ -1,0 +1,7 @@
+package:android
+package:com.android.settings
+package:com.android.vending
+package:com.google.android.gms
+package:com.sec.android.app.launcher
+package:com.samsung.android.messaging
+package:com.samsung.android.honeyboard

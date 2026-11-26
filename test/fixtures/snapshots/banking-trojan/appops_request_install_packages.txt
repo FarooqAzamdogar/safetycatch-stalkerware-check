@@ -1,0 +1,3 @@
+com.android.chrome
+com.ghisler.android.TotalCommander
+com.example.player.hd

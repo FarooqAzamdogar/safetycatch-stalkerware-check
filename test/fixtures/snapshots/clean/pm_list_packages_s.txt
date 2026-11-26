@@ -1,0 +1,12 @@
+package:android
+package:com.android.settings
+package:com.android.vending
+package:com.google.android.gms
+package:com.android.chrome
+package:com.sec.android.app.launcher
+package:com.samsung.android.messaging
+package:com.samsung.android.dialer
+package:com.samsung.android.honeyboard
+package:com.google.android.googlequicksearchbox
+package:com.sec.android.app.samsungapps
+package:com.samsung.android.app.routines

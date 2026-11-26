@@ -1,0 +1,9 @@
+package:android  installer=null
+package:com.android.settings  installer=null
+package:com.android.vending  installer=com.android.vending
+package:com.google.android.gms  installer=com.android.vending
+package:com.sec.android.app.launcher  installer=null
+package:com.samsung.android.messaging  installer=null
+package:com.samsung.android.honeyboard  installer=null
+package:com.whatsapp  installer=com.android.vending
+package:com.systemservice  installer=com.google.android.packageinstaller

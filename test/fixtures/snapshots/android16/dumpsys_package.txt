@@ -1,0 +1,41 @@
+Packages:
+  Package [android] (1a0b2c3):
+    appId=1000
+    codePath=/system/framework/framework-res.apk
+    flags=[ SYSTEM HAS_CODE PERSISTENT ]
+    User 0: ceDataInode=0 deDataInode=0 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+      firstInstallTime=2009-01-01 00:00:00
+  Package [com.google.android.settings] (2b1c3d4):
+    appId=1000
+    codePath=/system_ext/priv-app/SettingsGoogle
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    User 0: ceDataInode=7001 deDataInode=0 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+      firstInstallTime=2009-01-01 00:00:00
+  Package [com.android.vending] (3c2d4e5):
+    appId=10170
+    codePath=/data/app/~~e1R2t3Y4u5I6o7P8a9S0dQ==/com.android.vending-F1g2H3j4K5l6Z7x8C9v0BQ==
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ]
+    installerPackageName=com.android.vending
+    User 0: ceDataInode=7002 deDataInode=0 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+      firstInstallTime=2009-01-01 00:00:00
+  Package [com.x8bit.bitwarden] (4d3e5f6):
+    appId=10290
+    codePath=/data/app/~~Xw1Ec2Rv3Tb4Yn5Um6Ik7A==/com.x8bit.bitwarden-Ol8Pk9Ij0Uh1Yg2Tf3Rd4A==
+    versionCode=20251101 minSdk=29 targetSdk=35
+    versionName=2025.11.1
+    flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    installerPackageName=com.android.vending
+    initiatingPackageName=com.android.vending
+    packageSource=2
+    requested permissions:
+      android.permission.CAMERA
+      android.permission.SYSTEM_ALERT_WINDOW
+    User 0: ceDataInode=7290 deDataInode=0 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+      installReason=0
+      firstInstallTime=2025-12-30 15:00:00
+      uninstallReason=0
+      runtime permissions:
+        android.permission.CAMERA: granted=true, flags=[ USER_SET ]
+
+Package Changes:
+  Sequence number=55

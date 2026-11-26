@@ -1,0 +1,18 @@
+{
+  user_states=[
+    {
+      user_id=0
+      version=6
+      roles=[
+        {
+          name=android.app.role.SMS
+          holders=com.google.android.apps.messaging
+        }
+        {
+          name=android.app.role.DIALER
+          holders=com.google.android.dialer
+        }
+      ]
+    }
+  ]
+}

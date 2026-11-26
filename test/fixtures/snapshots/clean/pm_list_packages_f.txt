@@ -1,0 +1,16 @@
+package:/system/framework/framework-res.apk=android
+package:/system/priv-app/SecSettings/SecSettings.apk=com.android.settings
+package:/data/app/~~Qm3iX0fRk1aB2cD3eF4gHw==/com.android.vending-Aa1Bb2Cc3Dd4Ee5Ff6Gg7A==/base.apk=com.android.vending
+package:/data/app/~~Lp9oK8iJ7uH6yG5tF4rE3w==/com.google.android.gms-Zz9Yy8Xx7Ww6Vv5Uu4Tt3A==/base.apk=com.google.android.gms
+package:/data/app/~~Wq2eR3tY4uI5oP6aS7dF8g==/com.android.chrome-Hh1Jj2Kk3Ll4Mm5Nn6Oo7A==/base.apk=com.android.chrome
+package:/system/priv-app/TouchWizHome_2017/TouchWizHome_2017.apk=com.sec.android.app.launcher
+package:/system/priv-app/SamsungMessages/SamsungMessages.apk=com.samsung.android.messaging
+package:/system/priv-app/SamsungDialer/SamsungDialer.apk=com.samsung.android.dialer
+package:/system/app/HoneyBoard/HoneyBoard.apk=com.samsung.android.honeyboard
+package:/product/priv-app/Velvet/Velvet.apk=com.google.android.googlequicksearchbox
+package:/system/priv-app/GalaxyApps_OPEN/GalaxyApps_OPEN.apk=com.sec.android.app.samsungapps
+package:/system/priv-app/Routines/Routines.apk=com.samsung.android.app.routines
+package:/data/app/~~kJ2bS9xQ1w3ErTyUiOp0Aw==/com.whatsapp-Zx8cV7bN6mM5lK4jH3gF2w==/base.apk=com.whatsapp
+package:/data/app/~~bN7mM6lK5jH4gF3dS2aP1w==/com.spotify.music-Qq1Ww2Ee3Rr4Tt5Yy6Uu7A==/base.apk=com.spotify.music
+package:/data/app/~~tR5eW4qA3sD2fG1hJ0kL9w==/com.duolingo-Pp1Oo2Ii3Uu4Yy5Tt6Rr7A==/base.apk=com.duolingo
+package:/data/app/~~cV8bN7mQ6wE5rT4yU3iO2w==/com.samsung.android.app.notes-Ee1Rr2Tt3Yy4Uu5Ii6Oo7A==/base.apk=com.samsung.android.app.notes

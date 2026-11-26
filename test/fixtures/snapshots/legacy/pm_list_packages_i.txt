@@ -1,0 +1,6 @@
+package:android  installer=null
+package:com.android.settings  installer=null
+package:com.android.vending  installer=null
+package:com.android.mms  installer=null
+package:com.wondershare.famisafe.kids  installer=com.android.vending
+package:com.example.notes.backup  installer=null

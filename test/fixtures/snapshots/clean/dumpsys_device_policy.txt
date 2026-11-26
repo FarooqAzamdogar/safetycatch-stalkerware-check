@@ -1,0 +1,29 @@
+Current Device Policy Manager state:
+  Immutable state:
+    mHasFeature=true
+    mIsWatch=false
+    mIsAutomotive=false
+    mHasTelephonyFeature=true
+    mSafetyChecker=null
+  Device Owner Type: -1
+  Enabled Device Admins (User 0, provisioningState: 3):
+    com.google.android.gms/com.google.android.gms.mdm.receivers.MdmDeviceAdminReceiver:
+      uid=10146
+      testOnlyAdmin=false
+      policies:
+        wipe-data
+        reset-password
+        limit-password
+        watch-login
+        force-lock
+      passwordQuality=0x0
+      minimumPasswordLength=0
+    mPasswordOwner=-1
+    mPasswordTokenHandle=0
+    mUserControlDisabledPackages=[]
+    mAppsSuspended=false
+    mUserSetupComplete=true
+    mAffiliationIds=[]
+    mNewUserDisclaimer=not_needed
+  Encryption Status: per-user
+  Logout user: -1

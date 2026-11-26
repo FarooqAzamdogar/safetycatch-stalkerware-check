@@ -1,0 +1,11 @@
+
+[ro.build.version.release]: [12]
+[ro.build.version.sdk]: [31]
+garbage line without brackets
+[ro.build.version.security_patch]: [not-a-date]
+[ro.product.manufacturer]: [Generic[31mOEM]
+[ro.product.model]: [<img src=x onerror=alert(1)>]
+[persist.vendor.multiline]: [first line
+second line]
+[ro.boot.flash.locked]: [1]
+[ro.unterminated]: [this value never ends

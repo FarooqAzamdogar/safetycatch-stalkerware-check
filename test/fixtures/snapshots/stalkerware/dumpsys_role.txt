@@ -1,0 +1,23 @@
+{
+  user_states=[
+    {
+      user_id=0
+      version=3
+      packages_hash=9A8B7C6D5E4F3A2B1C0D9E8F7A6B5C4D3E2F1A0B9C8D7E6F5A4B3C2D1E0F9A8B
+      roles=[
+        {
+          name=android.app.role.DIALER
+          holders=com.samsung.android.dialer
+        }
+        {
+          name=android.app.role.HOME
+          holders=com.sec.android.app.launcher
+        }
+        {
+          name=android.app.role.SMS
+          holders=com.samsung.android.messaging
+        }
+      ]
+    }
+  ]
+}

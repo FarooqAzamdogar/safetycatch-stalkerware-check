@@ -1,0 +1,218 @@
+Activity Resolver Table:
+  Non-Data Actions:
+      android.intent.action.MAIN:
+        1f2e3d4 com.whatsapp/.Main filter 5c6b7a8
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+        2e3d4c5 com.systemservice/.MainActivity filter 6b7a8f9
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+
+Receiver Resolver Table:
+  Non-Data Actions:
+      android.app.action.DEVICE_ADMIN_ENABLED:
+        3d4c5b6 com.google.android.gms/.mdm.receivers.MdmDeviceAdminReceiver filter 7a8f9e0 permission android.permission.BIND_DEVICE_ADMIN
+          Action: "android.app.action.DEVICE_ADMIN_ENABLED"
+        4c5b6a7 com.systemservice/.receivers.AdminReceiver filter 8f9e0d1 permission android.permission.BIND_DEVICE_ADMIN
+          Action: "android.app.action.DEVICE_ADMIN_ENABLED"
+      android.intent.action.BOOT_COMPLETED:
+        5b6a7f8 com.systemservice/.receivers.BootReceiver filter 9e0d1c2
+          Action: "android.intent.action.BOOT_COMPLETED"
+
+Service Resolver Table:
+  Non-Data Actions:
+      android.accessibilityservice.AccessibilityService:
+        6a7f8e9 com.systemservice/.services.AccessService filter 0d1c2b3 permission android.permission.BIND_ACCESSIBILITY_SERVICE
+          Action: "android.accessibilityservice.AccessibilityService"
+      android.service.notification.NotificationListenerService:
+        7f8e9d0 com.systemservice/.services.NotifService filter 1c2b3a4 permission android.permission.BIND_NOTIFICATION_LISTENER_SERVICE
+          Action: "android.service.notification.NotificationListenerService"
+
+Packages:
+  Package [android] (1a0b2c3):
+    userId=1000
+    pkg=Package{9d8e7f6 android}
+    codePath=/system/framework/framework-res.apk
+    versionCode=30 minSdk=30 targetSdk=30
+    versionName=11
+    flags=[ SYSTEM HAS_CODE PERSISTENT ALLOW_CLEAR_USER_DATA ]
+    timeStamp=2008-12-31 01:00:00
+    firstInstallTime=2008-12-31 01:00:00
+    lastUpdateTime=2008-12-31 01:00:00
+    User 0: ceDataInode=0 installed=true hidden=false suspended=false stopped=false notLaunched=false enabled=0 instant=false virtual=false
+  Package [com.android.settings] (2b1c3d4):
+    userId=1000
+    pkg=Package{8c7d6e5 com.android.settings}
+    codePath=/system/priv-app/SecSettings
+    versionCode=1100000000 minSdk=30 targetSdk=30
+    versionName=11
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    timeStamp=2008-12-31 01:00:00
+    firstInstallTime=2008-12-31 01:00:00
+    lastUpdateTime=2008-12-31 01:00:00
+    User 0: ceDataInode=3001 installed=true hidden=false suspended=false stopped=false notLaunched=false enabled=0 instant=false virtual=false
+  Package [com.android.vending] (3c2d4e5):
+    userId=10079
+    pkg=Package{7b6c5d4 com.android.vending}
+    codePath=/data/app/~~yT5rE4wQ3aS2dF1gH0jK9w==/com.android.vending-Mn1Bv2Cx3Zl4Kj5Hg6Fd7A==
+    versionCode=84612730 minSdk=24 targetSdk=33
+    versionName=46.1.27-31 [0] [PR] 812345678
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ALLOW_BACKUP ]
+    timeStamp=2026-11-02 04:12:01
+    firstInstallTime=2008-12-31 01:00:00
+    lastUpdateTime=2026-11-02 04:12:04
+    installerPackageName=com.android.vending
+    User 0: ceDataInode=3002 installed=true hidden=false suspended=false stopped=false notLaunched=false enabled=0 instant=false virtual=false
+  Package [com.google.android.gms] (4d3e5f6):
+    userId=10096
+    pkg=Package{6a5b4c3 com.google.android.gms}
+    codePath=/data/app/~~uI8oP7aS6dF5gH4jK3lZ2w==/com.google.android.gms-Qw1Er2Ty3Ui4Op5As6Df7A==
+    versionCode=254534035 minSdk=30 targetSdk=33
+    versionName=25.45.34 (190400-831092611)
+    flags=[ SYSTEM HAS_CODE PERSISTENT ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ALLOW_BACKUP ]
+    timeStamp=2026-11-18 02:40:11
+    firstInstallTime=2008-12-31 01:00:00
+    lastUpdateTime=2026-11-18 02:40:15
+    installerPackageName=com.android.vending
+    User 0: ceDataInode=3003 installed=true hidden=false suspended=false stopped=false notLaunched=false enabled=0 instant=false virtual=false
+  Package [com.sec.android.app.launcher] (6f5a7b8):
+    userId=10058
+    pkg=Package{4e3d2c1 com.sec.android.app.launcher}
+    codePath=/system/priv-app/TouchWizHome_2017
+    versionCode=1100000123 minSdk=30 targetSdk=30
+    versionName=11.0.10.12
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    timeStamp=2008-12-31 01:00:00
+    firstInstallTime=2008-12-31 01:00:00
+    lastUpdateTime=2008-12-31 01:00:00
+    User 0: ceDataInode=3004 installed=true hidden=false suspended=false stopped=false notLaunched=false enabled=0 instant=false virtual=false
+  Package [com.samsung.android.messaging] (7a6b8c9):
+    userId=10061
+    pkg=Package{3d2c1b0 com.samsung.android.messaging}
+    codePath=/system/priv-app/SamsungMessages
+    versionCode=1100000501 minSdk=30 targetSdk=30
+    versionName=11.0.05.01
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    timeStamp=2008-12-31 01:00:00
+    firstInstallTime=2008-12-31 01:00:00
+    lastUpdateTime=2008-12-31 01:00:00
+    User 0: ceDataInode=3005 installed=true hidden=false suspended=false stopped=false notLaunched=false enabled=0 instant=false virtual=false
+      runtime permissions:
+        android.permission.READ_SMS: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT ]
+        android.permission.RECEIVE_SMS: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT ]
+  Package [com.samsung.android.honeyboard] (9c8d0e1):
+    userId=10066
+    pkg=Package{1b0a9f8 com.samsung.android.honeyboard}
+    codePath=/system/app/HoneyBoard
+    versionCode=1100000600 minSdk=30 targetSdk=30
+    versionName=4.2.00.71
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    timeStamp=2008-12-31 01:00:00
+    firstInstallTime=2008-12-31 01:00:00
+    lastUpdateTime=2008-12-31 01:00:00
+    User 0: ceDataInode=3006 installed=true hidden=false suspended=false stopped=false notLaunched=false enabled=0 instant=false virtual=false
+  Package [com.whatsapp] (3f2a1b0):
+    userId=10245
+    pkg=Package{7c1d2e3 com.whatsapp}
+    codePath=/data/app/~~kJ2bS9xQ1w3ErTyUiOp0Aw==/com.whatsapp-Zx8cV7bN6mM5lK4jH3gF2w==
+    versionCode=242516004 minSdk=21 targetSdk=34
+    versionName=2.25.16.4
+    flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    timeStamp=2026-10-28 08:14:02
+    firstInstallTime=2024-02-11 17:20:41
+    lastUpdateTime=2026-10-28 08:14:31
+    installerPackageName=com.android.vending
+    installInitiatingPackageName=com.android.vending
+    requested permissions:
+      android.permission.CAMERA
+      android.permission.RECORD_AUDIO
+      android.permission.READ_CONTACTS
+    User 0: ceDataInode=3110 installed=true hidden=false suspended=false stopped=false notLaunched=false enabled=0 instant=false virtual=false
+      gids=[3003]
+      runtime permissions:
+        android.permission.CAMERA: granted=true, flags=[ USER_SET ]
+        android.permission.RECORD_AUDIO: granted=true, flags=[ USER_SET ]
+        android.permission.READ_CONTACTS: granted=true, flags=[ USER_SET ]
+  Package [com.systemservice] (8e1f7a3):
+    userId=10287
+    pkg=Package{5d4c3b2 com.systemservice}
+    codePath=/data/app/~~Hs8dK2mP0qR4tV6xZ1bN3w==/com.systemservice-Lq7Wc5Te9Yu3Io1Pa8Sd2A==
+    resourcePath=/data/app/~~Hs8dK2mP0qR4tV6xZ1bN3w==/com.systemservice-Lq7Wc5Te9Yu3Io1Pa8Sd2A==
+    legacyNativeLibraryDir=/data/app/~~Hs8dK2mP0qR4tV6xZ1bN3w==/com.systemservice-Lq7Wc5Te9Yu3Io1Pa8Sd2A==/lib
+    primaryCpuAbi=null
+    secondaryCpuAbi=null
+    versionCode=127 minSdk=21 targetSdk=28
+    versionName=7.2.1
+    splits=[base]
+    apkSigningVersion=2
+    applicationInfo=ApplicationInfo{3c2b1a0 com.systemservice}
+    flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION PRIVATE_FLAG_REQUEST_LEGACY_EXTERNAL_STORAGE ]
+    dataDir=/data/user/0/com.systemservice
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    timeStamp=2026-11-20 21:47:10
+    firstInstallTime=2026-11-20 21:47:12
+    lastUpdateTime=2026-11-20 21:47:12
+    installerPackageName=com.google.android.packageinstaller
+    installInitiatingPackageName=com.android.chrome
+    signatures=PackageSignatures{2b1a0f9 version:2, signatures:[0f1e2d3c], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    requested permissions:
+      android.permission.READ_SMS
+      android.permission.RECEIVE_SMS
+      android.permission.READ_CALL_LOG
+      android.permission.READ_CONTACTS
+      android.permission.ACCESS_FINE_LOCATION
+      android.permission.ACCESS_COARSE_LOCATION
+      android.permission.ACCESS_BACKGROUND_LOCATION
+      android.permission.RECORD_AUDIO
+      android.permission.CAMERA
+      android.permission.READ_PHONE_STATE
+      android.permission.SYSTEM_ALERT_WINDOW
+      android.permission.PACKAGE_USAGE_STATS
+      android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
+      android.permission.RECEIVE_BOOT_COMPLETED
+      android.permission.FOREGROUND_SERVICE
+      android.permission.INTERNET
+      android.permission.MANAGE_EXTERNAL_STORAGE
+    install permissions:
+      android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      android.permission.FOREGROUND_SERVICE: granted=true
+      android.permission.INTERNET: granted=true
+    User 0: ceDataInode=3301 installed=true hidden=false suspended=false stopped=false notLaunched=false enabled=0 instant=false virtual=false
+      gids=[3003]
+      runtime permissions:
+        android.permission.READ_SMS: granted=true, flags=[ USER_SET|REVIEW_REQUIRED ]
+        android.permission.RECEIVE_SMS: granted=true, flags=[ USER_SET ]
+        android.permission.READ_CALL_LOG: granted=true, flags=[ USER_SET ]
+        android.permission.READ_CONTACTS: granted=true, flags=[ USER_SET ]
+        android.permission.ACCESS_FINE_LOCATION: granted=true, flags=[ USER_SET ]
+        android.permission.ACCESS_COARSE_LOCATION: granted=true, flags=[ USER_SET ]
+        android.permission.ACCESS_BACKGROUND_LOCATION: granted=true, flags=[ USER_SET ]
+        android.permission.RECORD_AUDIO: granted=true, flags=[ USER_SET ]
+        android.permission.CAMERA: granted=true, flags=[ USER_SET ]
+        android.permission.READ_PHONE_STATE: granted=true, flags=[ USER_SET ]
+      disabledComponents:
+        com.systemservice.MainActivity
+
+Hidden system packages:
+  Package [com.android.vending] (0c1d2e3):
+    userId=10079
+    codePath=/system/priv-app/Phonesky
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ]
+  Package [com.google.android.gms] (1d2e3f4):
+    userId=10096
+    codePath=/system/priv-app/PrebuiltGmsCore
+    flags=[ SYSTEM HAS_CODE PERSISTENT ALLOW_CLEAR_USER_DATA ]
+
+Package Changes:
+  Sequence number=2210
+  User 0:
+    seq=2209, package=com.systemservice
+
+Dexopt state:
+  [com.systemservice]
+    path: /data/app/~~Hs8dK2mP0qR4tV6xZ1bN3w==/com.systemservice-Lq7Wc5Te9Yu3Io1Pa8Sd2A==/base.apk
+      arm64: [status=speed-profile] [reason=install]

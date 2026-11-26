@@ -1,0 +1,44 @@
+ActionGuard Phone (actionguard-phone)
+Copyright 2026 The ActionGuard Authors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The rule definitions (src/rules/rules.ts) and their plain-language texts
+(the "rule.*" entries in src/i18n/en.ts) are additionally available under the
+Creative Commons Attribution 4.0 International licence (CC BY 4.0).
+
+-------------------------------------------------------------------------------
+Third-party data
+-------------------------------------------------------------------------------
+
+data/echap-indicators.json
+
+  Derived from "Stalkerware Indicators of Compromise" by Echap
+  (https://echap.eu.org/), maintained by Julien Voisin, Tek and contributors.
+  Source: https://github.com/AssoEchap/stalkerware-indicators
+  Pinned version: commit 426156175adc84af7fbdd41486c046f9ecb40436
+  (2026-10-20T19:19:33Z), files ioc.yaml, watchware.yaml and samples.csv.
+  Retrieved 2026-11-26.
+  Licence: Creative Commons Attribution 4.0 International (CC BY 4.0),
+  https://creativecommons.org/licenses/by/4.0/ (as stated in the upstream
+  README).
+
+  Changes made: converted from YAML/CSV to JSON; kept app names, aliases,
+  type (stalkerware or watchware), Android package names, signing-certificate
+  SHA-1 fingerprints and sample SHA-256 hashes; dropped websites, distribution
+  sites, C2 domains and IP addresses, and iOS bundle IDs; skipped entries that
+  are not valid Android package names, SHA-1 or SHA-256 values. The SHA-256
+  of each upstream file is recorded inside the JSON file ("source.files").
+
+  Echap's notice: the indicators "are not providing a complete detection of
+  stalkerware applications" and there is "no guarantee that it is accurate".
+
+  Files downloaded later with `ag-phone update-iocs` come from the same
+  repository under the same licence and are converted the same way.
+
+-------------------------------------------------------------------------------
+Third-party code
+-------------------------------------------------------------------------------
+
+The distributed CLI (dist/ag-phone.mjs) contains no third-party runtime code.
+Development tools (TypeScript, esbuild, @types/node) are not distributed.

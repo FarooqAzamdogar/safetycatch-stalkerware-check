@@ -1,0 +1,5 @@
+package:android  installer=null
+package:com.android.settings  installer=null
+package:com.android.vending  installer=com.android.vending
+package:com.google.android.documentsui  installer=null
+package:com.example.securetunnel  installer=com.google.android.packageinstaller

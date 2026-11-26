@@ -1,0 +1,4 @@
+package:com.whatsapp
+package:com.spotify.music
+package:com.duolingo
+package:com.samsung.android.app.notes

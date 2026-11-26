@@ -1,0 +1,52 @@
+Activity Resolver Table:
+  Non-Data Actions:
+      android.intent.action.MAIN:
+        1a2b3c4 com.whatsapp/.Main filter 5d6e7f8
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+        2b3c4d5 com.example.cutoff/.Main filter 6e7f809
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+      this is not a valid resolver line
+        zzzz com.example.bogus/.X filter 1
+
+Packages:
+  Package [android] (1a0b2c3):
+    appId=1000
+    codePath=/system/framework/framework-res.apk
+    flags=[ SYSTEM HAS_CODE PERSISTENT ]
+    User 0: ceDataInode=0 installed=true hidden=false suspended=false stopped=false notLaunched=false enabled=0 instant=false virtual=false
+  Package [com.whatsapp] (3f2a1b0):
+    appId=10245
+    codePath=/data/app/~~kJ2bS9xQ1w3ErTyUiOp0Aw==/com.whatsapp-Zx8cV7bN6mM5lK4jH3gF2w==
+    versionCode=242516004 minSdk=21 targetSdk=34
+    flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    timeStamp=not a time
+    installerPackageName=com.android.vending
+    User 0: ceDataInode=6110 installed=true hidden=false suspended=false stopped=false notLaunched=false enabled=0 instant=false virtual=false
+      firstInstallTime=2024-01-01 10:00:00
+  Package [Bad Package Name!] (dead):
+    appId=10999
+  Package [com.example.helper] (4c3d2e1):
+    appId=10290
+    codePath=/data/app/~~aA1bB2cC3dD4eE5fF6gG7A==/com.example.helper-hH8iI9jJ0kK1lL2mM3nN4A==
+    versionCode=5 minSdk=24 targetSdk=30
+    flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    timeStamp=2026-11-01 12:00:00
+    installerPackageName=com.google.android.packageinstaller
+    requested permissions:
+      android.permission.RECORD_AUDIO
+      android.permission.ACCESS_FINE_LOCATION
+    User 0: ceDataInode=6201 installed=true hidden=false suspended=false stopped=false notLaunched=false enabled=0 instant=false virtual=false
+      firstInstallTime=2026-11-01 12:00:00
+      runtime permissions:
+        android.permission.RECORD_AUDIO: granted=true, flags=[ USER_SET ]
+        android.permission.ACCESS_FINE_LOCATION: granted=true, flags=[ USER_SET ]
+  Package [com.example.cutoff] (5d4e3f2):
+    appId=10291
+    codePath=/data/app/~~zZ9yY8xX7wW6vV5uU4tT3A==/com.example.cutoff-sS2rR1qQ0pP9oO8nN7mM6A==
+    versionCode=1 minSdk=24 targetSdk=33
+    flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    requested permissions:
+      android.permission.READ_SMS
+      android.permission.REC

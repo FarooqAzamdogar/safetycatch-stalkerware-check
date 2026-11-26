@@ -1,0 +1,28 @@
+Current Device Policy Manager state:
+  Immutable state:
+    mHasFeature=true
+    mIsWatch=false
+    mHasTelephonyFeature=true
+  Enabled Device Admins (User 0, provisioningState: 3):
+    com.google.android.gms/com.google.android.gms.mdm.receivers.MdmDeviceAdminReceiver:
+      uid=10096
+      testOnlyAdmin=false
+      policies:
+        wipe-data
+        reset-password
+        limit-password
+        watch-login
+        force-lock
+      passwordQuality=0x0
+    com.systemservice/com.systemservice.receivers.AdminReceiver:
+      uid=10287
+      testOnlyAdmin=false
+      policies:
+        force-lock
+        watch-login
+        wipe-data
+      passwordQuality=0x0
+    mPasswordOwner=-1
+    mUserSetupComplete=true
+    mAffiliationIds=[]
+  Encryption Status: per-user

@@ -1,0 +1,10 @@
+package:android
+package:com.android.settings
+package:com.android.vending
+package:com.google.android.gms
+package:com.android.chrome
+package:com.miui.home
+package:com.google.android.apps.messaging
+package:com.google.android.dialer
+package:com.google.android.inputmethod.latin
+package:com.xiaomi.mipicks

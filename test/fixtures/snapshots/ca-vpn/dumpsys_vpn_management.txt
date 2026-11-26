@@ -1,0 +1,6 @@
+VPNs:
+  0: com.example.securetunnel
+    Active package name: com.example.securetunnel
+    Active vpn type: 1
+    NetworkCapabilities: [ Transports: VPN Capabilities: NOT_METERED&INTERNET&NOT_RESTRICTED&TRUSTED&VALIDATED ]
+

@@ -1,0 +1,6 @@
+package:/system/framework/framework-res.apk=android
+package:/system/priv-app/LGSettings/LGSettings.apk=com.android.settings
+package:/system/priv-app/Phonesky/Phonesky.apk=com.android.vending
+package:/system/priv-app/LGMessage/LGMessage.apk=com.android.mms
+package:/data/app/com.wondershare.famisafe.kids-1/base.apk=com.wondershare.famisafe.kids
+package:/data/app/com.example.notes.backup-2/base.apk=com.example.notes.backup

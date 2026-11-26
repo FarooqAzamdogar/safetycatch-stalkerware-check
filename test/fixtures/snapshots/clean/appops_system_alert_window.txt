@@ -1,0 +1,2 @@
+com.samsung.android.app.routines
+com.google.android.gms

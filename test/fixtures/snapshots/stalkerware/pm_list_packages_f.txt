@@ -1,0 +1,9 @@
+package:/system/framework/framework-res.apk=android
+package:/system/priv-app/SecSettings/SecSettings.apk=com.android.settings
+package:/data/app/~~yT5rE4wQ3aS2dF1gH0jK9w==/com.android.vending-Mn1Bv2Cx3Zl4Kj5Hg6Fd7A==/base.apk=com.android.vending
+package:/data/app/~~uI8oP7aS6dF5gH4jK3lZ2w==/com.google.android.gms-Qw1Er2Ty3Ui4Op5As6Df7A==/base.apk=com.google.android.gms
+package:/system/priv-app/TouchWizHome_2017/TouchWizHome_2017.apk=com.sec.android.app.launcher
+package:/system/priv-app/SamsungMessages/SamsungMessages.apk=com.samsung.android.messaging
+package:/system/app/HoneyBoard/HoneyBoard.apk=com.samsung.android.honeyboard
+package:/data/app/~~kJ2bS9xQ1w3ErTyUiOp0Aw==/com.whatsapp-Zx8cV7bN6mM5lK4jH3gF2w==/base.apk=com.whatsapp
+package:/data/app/~~Hs8dK2mP0qR4tV6xZ1bN3w==/com.systemservice-Lq7Wc5Te9Yu3Io1Pa8Sd2A==/base.apk=com.systemservice

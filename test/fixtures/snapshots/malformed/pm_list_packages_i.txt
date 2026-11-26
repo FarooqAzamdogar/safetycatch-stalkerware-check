@@ -1,0 +1,1 @@
+Error: java.lang.SecurityException: Shell does not have permission to access user 0

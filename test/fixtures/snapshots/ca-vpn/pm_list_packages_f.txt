@@ -1,0 +1,5 @@
+package:/system/framework/framework-res.apk=android
+package:/system_ext/priv-app/Settings/Settings.apk=com.android.settings
+package:/data/app/~~e1R2t3Y4u5I6o7P8a9S0dQ==/com.android.vending-F1g2H3j4K5l6Z7x8C9v0BQ==/base.apk=com.android.vending
+package:/product/app/DocumentsUIGoogle/DocumentsUIGoogle.apk=com.google.android.documentsui
+package:/data/app/~~Vb3Nm5Qw7Er9Ty1Ui3Op5A==/com.example.securetunnel-As7Df9Gh1Jk3Lz5Xc7Vb9A==/base.apk=com.example.securetunnel

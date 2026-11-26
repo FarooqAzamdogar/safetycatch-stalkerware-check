@@ -1,0 +1,14 @@
+package:/system/framework/framework-res.apk=android
+package:/system/priv-app/Settings/Settings.apk=com.android.settings
+package:/data/app/~~e1R2t3Y4u5I6o7P8a9S0dQ==/com.android.vending-F1g2H3j4K5l6Z7x8C9v0BQ==/base.apk=com.android.vending
+package:/data/app/~~n1M2b3V4c5X6z7L8k9J0hQ==/com.google.android.gms-G1f2D3s4A5p6O7i8U9y0TQ==/base.apk=com.google.android.gms
+package:/data/app/~~r1E2w3Q4a5S6d7F8g9H0jQ==/com.android.chrome-K1l2Z3x4C5v6B7n8M9q0WQ==/base.apk=com.android.chrome
+package:/system/priv-app/MiuiHome/MiuiHome.apk=com.miui.home
+package:/product/app/PrebuiltBugle/PrebuiltBugle.apk=com.google.android.apps.messaging
+package:/product/priv-app/GoogleDialer/GoogleDialer.apk=com.google.android.dialer
+package:/product/app/LatinImeGoogle/LatinImeGoogle.apk=com.google.android.inputmethod.latin
+package:/system/priv-app/MiuiMarket/MiuiMarket.apk=com.xiaomi.mipicks
+package:/data/app/~~kJ2bS9xQ1w3ErTyUiOp0Aw==/com.whatsapp-Zx8cV7bN6mM5lK4jH3gF2w==/base.apk=com.whatsapp
+package:/data/app/~~p0O9i8U7y6T5r4E3w2Q1aQ==/com.ghisler.android.TotalCommander-L1k2J3h4G5f6D7s8A9z0XQ==/base.apk=com.ghisler.android.TotalCommander
+package:/data/app/~~Zq7Xw6Ce5Vr4Bt3Ny2Mu1A==/com.example.player.hd-Pd4Sf6Gh8Jk0Lz2Xc4Vb6A==/base.apk=com.example.player.hd
+package:/data/app/~~Ty5Ur7Ie9Ow1Pq3As5Df7A==/com.example.parcel.tracking-Gh9Jk1Lz3Xc5Vb7Nm9Qw1A==/base.apk=com.example.parcel.tracking
