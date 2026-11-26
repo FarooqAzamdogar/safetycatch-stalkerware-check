@@ -4,7 +4,7 @@ import { t } from '../i18n/index.ts';
 import { sanitizeDisplay } from '../util/text.ts';
 import { adbProblemMessage, CliError, locateAdb, pickDevice, type CliIO, type Flags } from './context.ts';
 
-/** `ag-phone doctor`: find adb, check the phone, explain any problem in plain words. */
+/** `safetycatch-phone doctor`: find adb, check the phone, explain any problem in plain words. */
 export async function doctorCommand(io: CliIO, flags: Flags): Promise<number> {
   const say = (text: string): void => io.stdout(`${text}\n`);
   say(t('doctor.title'));

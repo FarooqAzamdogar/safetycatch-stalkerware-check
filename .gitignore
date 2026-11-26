@@ -6,6 +6,6 @@ coverage/
 Thumbs.db
 
 # Snapshots and reports contain information about a real phone. Never commit them.
-ag-phone-snapshot-*/
-ag-phone-report*.html
-ag-phone-report*.json
+safetycatch-phone-snapshot-*/
+safetycatch-phone-report*.html
+safetycatch-phone-report*.json

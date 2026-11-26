@@ -1,5 +1,5 @@
 {
- "format": "actionguard-phone/echap-indicators@1",
+ "format": "safetycatch-stalkerware-check/echap-indicators@1",
  "source": {
   "name": "Echap stalkerware-indicators",
   "repository": "https://github.com/AssoEchap/stalkerware-indicators",

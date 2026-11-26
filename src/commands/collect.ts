@@ -9,10 +9,10 @@ function stamp(d: Date): string {
   return `${d.getFullYear()}${p(d.getMonth() + 1)}${p(d.getDate())}-${p(d.getHours())}${p(d.getMinutes())}${p(d.getSeconds())}`;
 }
 
-/** `ag-phone collect`: save a read-only snapshot of the phone to a new folder. */
+/** `safetycatch-phone collect`: save a read-only snapshot of the phone to a new folder. */
 export async function collectCommand(io: CliIO, flags: Flags): Promise<number> {
   const { client, device, adbInfo } = await connect(io, flags);
-  const dir = path.resolve(io.cwd, flags.out ?? `ag-phone-snapshot-${stamp(io.now())}`);
+  const dir = path.resolve(io.cwd, flags.out ?? `safetycatch-phone-snapshot-${stamp(io.now())}`);
   try {
     prepareSnapshotDir(dir);
   } catch (error) {

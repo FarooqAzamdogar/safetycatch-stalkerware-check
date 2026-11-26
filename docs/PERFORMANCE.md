@@ -10,7 +10,7 @@ the two variants run by run to cancel that drift.
 
 | | Before | After |
 |---|---|---|
-| `dist/` | 216,694 B (`ag-phone.mjs`) | 216,938 B (244 B launcher + the same 216,694 B CLI bundle) |
+| `dist/` | 216,694 B (`safetycatch-phone.mjs`) | 216,938 B (244 B launcher + the same 216,694 B CLI bundle) |
 | `data/echap-indicators.json` | 434,006 B | unchanged |
 | Tests (`node --test`) | 188 | 188 |
 
@@ -18,8 +18,8 @@ The CLI bundle is byte-for-byte the same code as before; only the launcher is ne
 
 ## Start-up
 
-`ag-phone --help` and a fixture scan
-(`ag-phone scan --snapshot test/fixtures/snapshots/stalkerware --no-color`), wall time of
+`safetycatch-phone --help` and a fixture scan
+(`safetycatch-phone scan --snapshot test/fixtures/snapshots/stalkerware --no-color`), wall time of
 the whole process, median, after two warm-up runs.
 
 Before (quiet machine, 20 runs each): bare `node -e 0` 62.2 ms, `--help` 94.2 ms,
@@ -52,7 +52,7 @@ folder in the temp folder (compiled code only, no phone data).
 
 ```sh
 pnpm run build
-node dist/ag-phone.mjs --help    # the first run fills the cache
+node dist/safetycatch-phone.mjs --help    # the first run fills the cache
 ```
 
 Then time repeated runs with and without `NODE_DISABLE_COMPILE_CACHE=1`, alternating the

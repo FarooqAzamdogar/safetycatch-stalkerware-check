@@ -14,4 +14,4 @@ Package names of well-known apps (WhatsApp, Spotify, Bitwarden, ...) are used to
 | `snapshots/legacy` | LG K8, Android 5.1 | Old layouts (`userId=`, `grantedPermissions:`), no `cmd`/role/deviceidle/appops, global unknown sources, watchware app, launcher fallback |
 | `snapshots/android16` | Pixel 9, Android 16 | Advanced Protection on, intrusion logging service present, store password manager with Accessibility (low, not "spyware") |
 
-The files are raw outputs exactly as `ag-phone collect` stores them (without `manifest.json`, so integrity shows as "no manifest"). `.gitattributes` stops git from changing their line endings.
+The files are raw outputs exactly as `safetycatch-phone collect` stores them (without `manifest.json`, so integrity shows as "no manifest"). `.gitattributes` stops git from changing their line endings.

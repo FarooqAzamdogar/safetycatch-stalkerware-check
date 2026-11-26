@@ -1,5 +1,5 @@
-ActionGuard Phone (actionguard-phone)
-Copyright 2026 The ActionGuard Authors
+SafetyCatch Phone (safetycatch-stalkerware-check)
+Copyright 2026 The SafetyCatch Authors
 
 This product is licensed under the Apache License, Version 2.0 (see LICENSE).
 
@@ -33,12 +33,12 @@ data/echap-indicators.json
   Echap's notice: the indicators "are not providing a complete detection of
   stalkerware applications" and there is "no guarantee that it is accurate".
 
-  Files downloaded later with `ag-phone update-iocs` come from the same
+  Files downloaded later with `safetycatch-phone update-iocs` come from the same
   repository under the same licence and are converted the same way.
 
 -------------------------------------------------------------------------------
 Third-party code
 -------------------------------------------------------------------------------
 
-The distributed CLI (dist/ag-phone.mjs) contains no third-party runtime code.
+The distributed CLI (dist/safetycatch-phone.mjs) contains no third-party runtime code.
 Development tools (TypeScript, esbuild, @types/node) are not distributed.

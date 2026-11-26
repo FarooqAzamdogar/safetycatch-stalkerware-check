@@ -2,7 +2,7 @@
 
 ## echap-indicators.json
 
-A converted copy of **Echap's stalkerware indicators**, used offline by `ag-phone scan`.
+A converted copy of **Echap's stalkerware indicators**, used offline by `safetycatch-phone scan`.
 
 - Source: https://github.com/AssoEchap/stalkerware-indicators (files `ioc.yaml`, `watchware.yaml`, `samples.csv`)
 - Pinned at commit `426156175adc84af7fbdd41486c046f9ecb40436` (2026-10-20), retrieved 2026-11-26
@@ -15,4 +15,4 @@ Echap: "these indicators are not providing a complete detection of stalkerware a
 
 To refresh this copy (maintainers): `node src/bin.ts update-iocs --output data/echap-indicators.json`, then review the diff and update NOTICE.
 
-Users get newer data with `ag-phone update-iocs`, which stores it in their own data folder, not here.
+Users get newer data with `safetycatch-phone update-iocs`, which stores it in their own data folder, not here.

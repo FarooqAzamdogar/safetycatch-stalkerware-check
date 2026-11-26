@@ -13,11 +13,11 @@ describe('command line', () => {
   it('prints help and version', async () => {
     const io = testIO();
     assert.equal(await main(['help'], io), 0);
-    assert.match(io.out.join(''), /ag-phone doctor/);
+    assert.match(io.out.join(''), /safetycatch-phone doctor/);
     assert.match(io.out.join(''), /never installs, removes or changes anything/);
     const v = testIO();
     assert.equal(await main(['--version'], v), 0);
-    assert.equal(v.out.join('').trim(), `ag-phone ${PRODUCT.version}`);
+    assert.equal(v.out.join('').trim(), `safetycatch-phone ${PRODUCT.version}`);
   });
 
   it('rejects unknown commands and options that do not belong to a command', async () => {

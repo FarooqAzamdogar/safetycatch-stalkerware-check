@@ -1,8 +1,8 @@
-# ActionGuard Phone
+# SafetyCatch Phone
 
 A careful, **read-only** check of an Android phone for stalkerware, spyware-like settings and banking-fraud warning signs, run from a computer over a USB cable (ADB). It is made for ordinary people and for the advocates who help them, and it explains everything in plain language.
 
-`ag-phone` never installs, removes or changes anything on the phone, and it writes nothing to the phone.
+`safetycatch-phone` never installs, removes or changes anything on the phone, and it writes nothing to the phone.
 
 > **Your safety comes first.** If you think someone is watching your phone, removing an app or changing a setting can alert the person who installed it, and that could make things more dangerous. Make a safety plan first, ideally with a trained advocate. Use a device the other person has never had in their hands to look for help. If you are in immediate danger, call your local emergency number.
 >
@@ -34,7 +34,7 @@ You need a computer (Windows, macOS or Linux), a USB cable that carries data, an
 
 1. **Node.js 22.18 or newer** from [nodejs.org](https://nodejs.org/).
 2. **adb** (Android Debug Bridge), part of Google's free [SDK Platform-Tools](https://developer.android.com/tools/releases/platform-tools):
-   - **Windows:** download the Windows ZIP and unzip it into your Downloads or Desktop folder (ag-phone finds it there). Some phones need the maker's [USB driver](https://developer.android.com/studio/run/oem-usb).
+   - **Windows:** download the Windows ZIP and unzip it into your Downloads or Desktop folder (safetycatch-phone finds it there). Some phones need the maker's [USB driver](https://developer.android.com/studio/run/oem-usb).
    - **macOS:** download the macOS ZIP, or `brew install --cask android-platform-tools`.
    - **Linux:** download the Linux ZIP, or `sudo apt install adb` (Debian/Ubuntu). If the phone shows "no permissions", follow [Google's Linux setup](https://developer.android.com/studio/run/device) (plugdev group and udev rules).
 3. **This tool.** It is not published to npm yet. From a copy of this repository:
@@ -42,28 +42,28 @@ You need a computer (Windows, macOS or Linux), a USB cable that carries data, an
    ```sh
    pnpm install --frozen-lockfile
    pnpm run build
-   node dist/ag-phone.mjs doctor
+   node dist/safetycatch-phone.mjs doctor
    ```
 
-   (`npm link` makes the `ag-phone` command available everywhere. With Node 22.18+ you can also run the source directly: `node src/bin.ts doctor`.)
+   (`npm link` makes the `safetycatch-phone` command available everywhere. With Node 22.18+ you can also run the source directly: `node src/bin.ts doctor`.)
 
 ## Use
 
 1. **On the phone, turn on USB debugging.** Open Settings > About phone and tap "Build number" 7 times (Samsung: About phone > Software information > Build number). Then Settings > System > Developer options > turn on "USB debugging". Google's steps: [developer options](https://developer.android.com/studio/debug/dev-options). Note: this adds a "Developer options" menu that someone checking the phone could notice; you can turn it off afterwards.
 2. **Connect the phone, unlock it, and tap Allow** on "Allow USB debugging?". Only tick "Always allow" on your own, trusted computer.
-3. **Check the setup:** `ag-phone doctor`
+3. **Check the setup:** `safetycatch-phone doctor`
 4. **Save a snapshot** (recommended; it is your evidence and lets an advocate look later without the phone):
-   `ag-phone collect --out my-phone-snapshot`
+   `safetycatch-phone collect --out my-phone-snapshot`
 5. **Make the report from the snapshot:**
-   `ag-phone scan --snapshot my-phone-snapshot --html report.html`
-   Or check the phone directly: `ag-phone scan`
+   `safetycatch-phone scan --snapshot my-phone-snapshot --html report.html`
+   Or check the phone directly: `safetycatch-phone scan`
 
 | Command | What it does |
 | --- | --- |
-| `ag-phone doctor [--adb PATH] [--serial ID]` | Finds adb, checks a phone is connected and allowed, explains any problem |
-| `ag-phone collect [--out DIR] [--deep]` | Saves raw read-only outputs, `manifest.json` and `SHA256SUMS` to a new folder |
-| `ag-phone scan [--snapshot DIR] [--json] [--html FILE] [--deep] [--recent-days N] [--iocs FILE]` | Analyses a snapshot or the connected phone; prints a report, or JSON with `--json` |
-| `ag-phone update-iocs [--data-dir DIR] [--output FILE]` | Downloads the newest Echap indicators (the only network command) |
+| `safetycatch-phone doctor [--adb PATH] [--serial ID]` | Finds adb, checks a phone is connected and allowed, explains any problem |
+| `safetycatch-phone collect [--out DIR] [--deep]` | Saves raw read-only outputs, `manifest.json` and `SHA256SUMS` to a new folder |
+| `safetycatch-phone scan [--snapshot DIR] [--json] [--html FILE] [--deep] [--recent-days N] [--iocs FILE]` | Analyses a snapshot or the connected phone; prints a report, or JSON with `--json` |
+| `safetycatch-phone update-iocs [--data-dir DIR] [--output FILE]` | Downloads the newest Echap indicators (the only network command) |
 
 `--deep` also computes the SHA-256 of each installed (third-party) app file *on the phone* (`sha256sum`, read-only) and compares it with Echap's known samples. It takes longer and copies nothing off the phone.
 
@@ -81,12 +81,12 @@ The report always starts with safety advice, then: summary, apps to look at, pho
 
 ## Network use
 
-Only `ag-phone update-iocs` uses the network, and only when you run it:
+Only `safetycatch-phone update-iocs` uses the network, and only when you run it:
 
 - `https://api.github.com/repos/AssoEchap/stalkerware-indicators/commits?sha=master&per_page=1` to learn the newest commit id, then
 - `https://raw.githubusercontent.com/AssoEchap/stalkerware-indicators/<commit>/{ioc.yaml,watchware.yaml,samples.csv}`.
 
-Nothing about you or the phone is sent (the User-Agent is `actionguard-phone/<version>`). Downloads are HTTPS-only, refuse redirects, have timeouts and size caps, and are checked before they replace the copy you have. The result is stored in your user data folder (`%LOCALAPPDATA%\actionguard-phone` on Windows, `~/Library/Application Support/actionguard-phone` on macOS, `~/.local/share/actionguard-phone` on Linux, or `AG_PHONE_DATA_DIR`). A pinned copy ships in `data/`, so the tool works fully offline.
+Nothing about you or the phone is sent (the User-Agent is `safetycatch-stalkerware-check/<version>`). Downloads are HTTPS-only, refuse redirects, have timeouts and size caps, and are checked before they replace the copy you have. The result is stored in your user data folder (`%LOCALAPPDATA%\safetycatch-stalkerware-check` on Windows, `~/Library/Application Support/safetycatch-stalkerware-check` on macOS, `~/.local/share/safetycatch-stalkerware-check` on Linux, or `SAFETYCATCH_PHONE_DATA_DIR`). A pinned copy ships in `data/`, so the tool works fully offline.
 
 ## Limitations
 
@@ -125,4 +125,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md), [docs/architecture.md](docs/architecture
 
 ## Licence
 
-Code: Apache-2.0 (see [LICENSE](LICENSE)). Rule definitions and their texts: also CC BY 4.0. Indicator data: Echap, CC BY 4.0 (see [NOTICE](NOTICE)). Copyright 2026 The ActionGuard Authors.
+Code: Apache-2.0 (see [LICENSE](LICENSE)). Rule definitions and their texts: also CC BY 4.0. Indicator data: Echap, CC BY 4.0 (see [NOTICE](NOTICE)). Copyright 2026 The SafetyCatch Authors.

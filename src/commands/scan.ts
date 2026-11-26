@@ -40,7 +40,7 @@ export function analyse(snapshot: Snapshot, loaded: LoadedIndicators, options: {
   return buildReport({ model, result, snapshot, indicators, generatedAt: options.now, deep: options.deep || snapshot.manifest?.deep === true || snapshot.outputs.has(STEP_IDS.apkHashes) });
 }
 
-/** `ag-phone scan`: analyse a snapshot folder or the connected phone and print a report. */
+/** `safetycatch-phone scan`: analyse a snapshot folder or the connected phone and print a report. */
 export async function scanCommand(io: CliIO, flags: Flags): Promise<number> {
   const loaded = loadIndicatorSet(io, flags);
   for (const w of loaded.warnings) io.stderr(`${t('error.indicatorWarning', { warning: w })}\n`);

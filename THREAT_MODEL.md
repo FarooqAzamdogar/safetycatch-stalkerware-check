@@ -1,6 +1,6 @@
 # Threat model
 
-ActionGuard Phone (`ag-phone`) is used in a setting where the person being harmed may be in danger, and where the person doing harm may control the phone, share the computer, or watch what the survivor does. This document lists what we protect, who we protect it from, where the trust boundaries are, and what is out of scope.
+SafetyCatch Phone (`safetycatch-phone`) is used in a setting where the person being harmed may be in danger, and where the person doing harm may control the phone, share the computer, or watch what the survivor does. This document lists what we protect, who we protect it from, where the trust boundaries are, and what is out of scope.
 
 ## Assets
 
@@ -70,12 +70,12 @@ Residual risk: a malicious upstream commit could remove entries (false negatives
 ## Trust boundaries
 
 ```
- [Phone] --USB/adb--> [adb on computer] --execFile--> [ag-phone] --> [snapshot folder / report]
+ [Phone] --USB/adb--> [adb on computer] --execFile--> [safetycatch-phone] --> [snapshot folder / report]
                                                          ^
                        [GitHub (Echap)] --HTTPS-- (update-iocs only)
 ```
 
-Everything that crosses into `ag-phone` (adb output, snapshot files, indicator files, environment, command-line arguments) is untrusted.
+Everything that crosses into `safetycatch-phone` (adb output, snapshot files, indicator files, environment, command-line arguments) is untrusted.
 
 ## Evidence handling
 

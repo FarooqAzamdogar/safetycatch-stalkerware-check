@@ -6,7 +6,7 @@ import { IndicatorFormatError } from '../iocs/indicators.ts';
 import { defaultDataDir, UPDATED_INDICATORS_FILE } from '../paths.ts';
 import { CliError, type CliIO, type Flags } from './context.ts';
 
-/** `ag-phone update-iocs`: the only command that uses the network. */
+/** `safetycatch-phone update-iocs`: the only command that uses the network. */
 export async function updateIocsCommand(io: CliIO, flags: Flags): Promise<number> {
   const dataDir = flags.dataDir ?? defaultDataDir({ env: io.env, platform: io.platform, homedir: io.homedir });
   const outputFile = flags.output !== undefined ? path.resolve(io.cwd, flags.output) : path.join(dataDir, UPDATED_INDICATORS_FILE);

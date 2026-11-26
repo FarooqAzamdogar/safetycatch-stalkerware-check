@@ -9,4 +9,4 @@ Documentation: [docs/rules.md](../../docs/rules.md). How to add a rule: [CONTRIB
 
 ## Licence
 
-The rule definitions in this folder (`rules.ts`) and their plain-language texts (the `rule.*` entries in `src/i18n/en.ts`) are rules and data authored by The ActionGuard Authors. Besides the project's Apache-2.0 licence, they are available under the **Creative Commons Attribution 4.0 International** licence (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), so other tools can reuse them with attribution.
+The rule definitions in this folder (`rules.ts`) and their plain-language texts (the `rule.*` entries in `src/i18n/en.ts`) are rules and data authored by The SafetyCatch Authors. Besides the project's Apache-2.0 licence, they are available under the **Creative Commons Attribution 4.0 International** licence (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), so other tools can reuse them with attribution.

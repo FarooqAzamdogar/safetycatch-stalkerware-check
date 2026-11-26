@@ -5,7 +5,7 @@
 // Placeholders look like {name}.
 
 export const en = {
-  'app.name': 'ActionGuard Phone',
+  'app.name': 'SafetyCatch Phone',
 
   // Severity and confidence
   'severity.safe': 'Good sign',
@@ -132,7 +132,7 @@ export const en = {
   'about.iocsOrigin.pinned': 'This is the copy that came with the tool.',
   'about.iocsOrigin.updated': 'Downloaded with update-iocs: {path}',
   'about.iocsOrigin.explicit': 'Loaded from: {path}',
-  'about.iocsOld': 'The stalkerware list is {days} days old. On a safe computer, run "ag-phone update-iocs" to get the newest list.',
+  'about.iocsOld': 'The stalkerware list is {days} days old. On a safe computer, run "safetycatch-phone update-iocs" to get the newest list.',
   'about.attribution': 'Indicator data by Echap (https://echap.eu.org/) and contributors: {repo}',
   'about.integrity.verified': 'Snapshot check: all files match the fingerprints saved when they were collected.',
   'about.integrity.modified': 'Snapshot check: some files changed after collection: {problems}',
@@ -494,14 +494,14 @@ export const en = {
     'Consider turning on "intrusion logging" (Advanced Protection > Expert features) so experts can check later if needed.',
 
   // ---------------------------------------------------------------- CLI
-  'cli.help': `ag-phone: a careful, read-only check of an Android phone for stalkerware and other warning signs.
+  'cli.help': `safetycatch-phone: a careful, read-only check of an Android phone for stalkerware and other warning signs.
 
 Usage:
-  ag-phone doctor                 Check that adb is installed and the phone is connected
-  ag-phone collect [--out DIR]    Save a snapshot of the phone (read-only) to a folder
-  ag-phone scan                   Check the connected phone now
-  ag-phone scan --snapshot DIR    Check a saved snapshot (no phone needed)
-  ag-phone update-iocs            Download the newest stalkerware list (uses the internet)
+  safetycatch-phone doctor                 Check that adb is installed and the phone is connected
+  safetycatch-phone collect [--out DIR]    Save a snapshot of the phone (read-only) to a folder
+  safetycatch-phone scan                   Check the connected phone now
+  safetycatch-phone scan --snapshot DIR    Check a saved snapshot (no phone needed)
+  safetycatch-phone update-iocs            Download the newest stalkerware list (uses the internet)
 
 Options:
   --adb PATH        Path to adb (or to the platform-tools folder)
@@ -521,7 +521,7 @@ This tool never installs, removes or changes anything on the phone.
 Safety first: removing a monitoring app can alert the person who installed it.
 Read the safety advice in the README before you change anything.`,
   'cli.unknownCommand': 'Unknown command: {command}',
-  'cli.usageHint': 'Run "ag-phone help" to see how to use this tool.',
+  'cli.usageHint': 'Run "safetycatch-phone help" to see how to use this tool.',
   'cli.optionNotFor': 'The option --{option} cannot be used with "{command}".',
 
   // Doctor
@@ -535,9 +535,9 @@ Read the safety advice in the README before you change anything.`,
      {url}
   2. Unzip it, for example into your Downloads folder.
   3. Run this again and say where adb is, for example:
-       ag-phone doctor --adb "C:\\Users\\YOU\\Downloads\\platform-tools\\adb.exe"   (Windows)
-       ag-phone doctor --adb ~/Downloads/platform-tools/adb                       (macOS, Linux)
-     If you unzip it into Downloads, Desktop or your home folder, ag-phone finds it by itself.
+       safetycatch-phone doctor --adb "C:\\Users\\YOU\\Downloads\\platform-tools\\adb.exe"   (Windows)
+       safetycatch-phone doctor --adb ~/Downloads/platform-tools/adb                       (macOS, Linux)
+     If you unzip it into Downloads, Desktop or your home folder, safetycatch-phone finds it by itself.
   You can also install it with a package manager (macOS: brew install --cask android-platform-tools; Debian/Ubuntu: sudo apt install adb).`,
   'doctor.adbRejectedScript': 'Please point --adb at the adb program itself (adb.exe on Windows), not a script.',
   'doctor.adbRejectedMissing': 'No adb program was found at: {path}',
@@ -559,7 +559,7 @@ Read the safety advice in the README before you change anything.`,
   'doctor.multiple': 'More than one phone is connected. Choose one with --serial ID: {list}',
   'doctor.serialNotFound': 'No connected phone has the serial {serial}. Connected: {list}',
   'doctor.ready': 'Ready: {model}, Android {version}.',
-  'doctor.next': 'Next: run "ag-phone collect" to save a snapshot, or "ag-phone scan" to check the phone now.',
+  'doctor.next': 'Next: run "safetycatch-phone collect" to save a snapshot, or "safetycatch-phone scan" to check the phone now.',
 
   // Collect
   'collect.start': 'Reading information from the phone. This tool only reads; it changes nothing on the phone. This can take a minute or two.',
@@ -580,7 +580,7 @@ Read the safety advice in the README before you change anything.`,
   'collect.step.hashes': 'Fingerprinting app files (--deep, can take a few minutes)',
   'collect.done': 'Snapshot saved to: {dir}',
   'collect.doneNote':
-    'It holds technical information about the phone and its apps (no messages, photos, contacts or call history). Keep it somewhere safe. To make a report from it later, run: ag-phone scan --snapshot "{dir}"',
+    'It holds technical information about the phone and its apps (no messages, photos, contacts or call history). Keep it somewhere safe. To make a report from it later, run: safetycatch-phone scan --snapshot "{dir}"',
   'collect.deviceLost': 'The phone disconnected before the check finished ({error}). What was read so far was kept.',
   'collect.badDir': 'Cannot use that folder: {error}',
 

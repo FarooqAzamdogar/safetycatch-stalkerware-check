@@ -12,7 +12,7 @@ We aim to acknowledge reports within 7 days and to agree a fix and disclosure da
 
 Because this tool is used by people at risk, we treat these as security issues, not just bugs:
 
-- Any way to make `ag-phone` **change the phone** (install, remove, change a setting, write a file) or run a command outside the read-only allowlist.
+- Any way to make `safetycatch-phone` **change the phone** (install, remove, change a setting, write a file) or run a command outside the read-only allowlist.
 - Command injection through adb output, snapshot files, indicator files or arguments.
 - HTML or terminal injection through phone data in reports.
 - Reading files outside a snapshot folder, or writing outside the paths the user chose.

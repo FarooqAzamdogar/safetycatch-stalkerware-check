@@ -1,4 +1,4 @@
-// Entry point of the built `ag-phone` command (dist/ag-phone.mjs). It turns on
+// Entry point of the built `safetycatch-phone` command (dist/safetycatch-phone.mjs). It turns on
 // Node's on-disk compile cache, so every start after the first reuses the
 // compiled CLI instead of compiling it again, and then loads the CLI
 // (src/bin.ts). The build keeps the CLI in a separate file so that it is

@@ -12,12 +12,12 @@ This guide is for advocates, clinic volunteers and helpers who check a phone wit
 ## The check
 
 ```sh
-ag-phone doctor
-ag-phone collect --out case-123-2026-11-26
-ag-phone scan --snapshot case-123-2026-11-26 --html case-123-report.html
+safetycatch-phone doctor
+safetycatch-phone collect --out case-123-2026-11-26
+safetycatch-phone scan --snapshot case-123-2026-11-26 --html case-123-report.html
 ```
 
-- `collect` keeps the raw outputs. You can re-scan later with newer indicators (`ag-phone update-iocs` on a computer with internet, then scan again) without the phone.
+- `collect` keeps the raw outputs. You can re-scan later with newer indicators (`safetycatch-phone update-iocs` on a computer with internet, then scan again) without the phone.
 - `--deep` also fingerprints app files on the phone (slower). Use it when an app looks suspicious but is not on the list.
 - `--recent-days N` changes what counts as "recently installed" (default 30). Match it to when the survivor thinks the phone was out of their sight.
 
@@ -33,7 +33,7 @@ ag-phone scan --snapshot case-123-2026-11-26 --html case-123-report.html
 
 ## Evidence handling
 
-- The snapshot folder contains `manifest.json` (times, commands, exit codes, SHA-256 of each file) and `SHA256SUMS`. Anyone can verify it: `sha256sum -c SHA256SUMS` (Linux/macOS) or by re-running `ag-phone scan --snapshot`, which reports "verified" or lists changed files.
+- The snapshot folder contains `manifest.json` (times, commands, exit codes, SHA-256 of each file) and `SHA256SUMS`. Anyone can verify it: `sha256sum -c SHA256SUMS` (Linux/macOS) or by re-running `safetycatch-phone scan --snapshot`, which reports "verified" or lists changed files.
 - Keep the snapshot unchanged; copy it rather than editing it. Record where it is stored and who had access.
 - `collect` refuses to write into a folder that already has files, so separate checks never mix.
 - This is not a forensic acquisition. For court cases, contact a forensic expert before changing anything on the phone; the snapshot helps them decide what to collect. Do not remove apps or factory-reset before deciding about evidence.

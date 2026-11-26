@@ -55,7 +55,7 @@ describe('update-iocs', () => {
       assert.ok(seen.urls.slice(1).every((u) => u.includes(`/${'1'.repeat(40)}/`)));
       assert.ok(seen.inits.every((i) => i?.redirect === 'error'));
       const ua = (seen.inits[0]?.headers as Record<string, string>)['User-Agent'] ?? '';
-      assert.match(ua, /^actionguard-phone\/\d/);
+      assert.match(ua, /^safetycatch-stalkerware-check\/\d/);
       assert.ok(existsSync(out));
       assert.ok(!existsSync(`${out}.${process.pid}.tmp`));
     } finally {

@@ -4,7 +4,7 @@ import { realExec } from './adb/exec.ts';
 import { main } from './cli.ts';
 import type { CliIO } from './commands/context.ts';
 
-// Entry point of the `ag-phone` command. All real-world effects are wired here;
+// Entry point of the `safetycatch-phone` command. All real-world effects are wired here;
 // everything else receives them through CliIO so it can be tested offline.
 
 const io: CliIO = {

@@ -1,4 +1,4 @@
-# What `ag-phone` reads from a phone
+# What `safetycatch-phone` reads from a phone
 
 Every command below is sent as `adb -s <serial> shell <command>` and must pass the read-only allowlist in `src/adb/policy.ts` before adb is started. Nothing is installed, removed, changed or written on the phone. No messages, photos, contacts, call history, notifications, browser history, backups or logs are read.
 

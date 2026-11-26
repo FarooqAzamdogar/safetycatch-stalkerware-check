@@ -102,7 +102,7 @@ describe('JSON report', () => {
   const json = JSON.parse(renderJson(report)) as Record<string, unknown>;
 
   it('has a versioned format and the same content as the report object', () => {
-    assert.equal(json['format'], 'actionguard-phone/report@1');
+    assert.equal(json['format'], 'safetycatch-stalkerware-check/report@1');
     assert.equal((json['apps'] as unknown[]).length, report.apps.length);
   });
 

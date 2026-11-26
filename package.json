@@ -1,12 +1,12 @@
 {
-  "name": "actionguard-phone",
+  "name": "safetycatch-stalkerware-check",
   "version": "0.1.0",
   "description": "Survivor-aware check of an Android phone for stalkerware, spyware-like settings and banking-fraud warning signs, run from a computer over USB (ADB). Read-only.",
   "license": "Apache-2.0",
   "type": "module",
   "private": true,
   "bin": {
-    "ag-phone": "dist/ag-phone.mjs"
+    "safetycatch-phone": "dist/safetycatch-phone.mjs"
   },
   "files": [
     "dist",
